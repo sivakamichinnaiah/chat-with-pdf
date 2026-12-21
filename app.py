@@ -355,14 +355,6 @@ Question:
 """
 
     try:
-        if (
-            not GROQ_API_KEY
-            or GROQ_API_KEY == "PASTE_YOUR_GROQ_KEY"
-        ):
-            raise ValueError(
-                "Please configure your Groq API key."
-            )
-
         ai = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
         response = ai.chat.completions.create(
