@@ -1,5 +1,5 @@
-streamlit 
-pypdf 
-chromadb 
-groq 
-pysqlite3-binary; sys_platform == "linux"
+streamlit
+pypdf
+chromadb==1.5.9
+tokenizers==0.21.1
+groq
